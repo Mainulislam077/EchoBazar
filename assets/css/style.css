@@ -1,0 +1,1241 @@
+:root {
+    --gren-gray-scale-900: #002603;
+    --gren-gray-scale-800: #173b1a;
+    --gren-gray-scale-700: #2b572e;
+    --gren-gray-scale-600: #406b42;
+    --gren-gray-scale-500: #618062;
+    --gren-gray-scale-400: #7a997c;
+    --gren-gray-scale-300: #96b297;
+    --gren-gray-scale-200: #b4ccb4;
+    --gren-gray-scale-100: #dae5da;
+    --gren-gray-scale-50: #edf2ee;
+    --gray-scale-gray--900: #1a1a1a;
+    --gray-scale-gray--800: #333;
+    --gray-scale-gray--700: #4d4d4d;
+    --gray-scale-gray--600: #666;
+    --gray-scale-gray--500: #808080;
+    --gray-scale-gray--400: #999;
+    --gray-scale-gray--300: #b3b3b3;
+    --gray-scale-gray--200: #ccc;
+    --gray-scale-gray--100: #e5e5e5;
+    --gray-scale-gray--50: #f2f2f2;
+    --gray-scale-white: #fff;
+    --branding-success-bright: #84d187;
+    --branding-success: #00b207;
+    --branding-success-dark: #2c742f;
+    --branding-warning: #ff8a00;
+    --branding-error: #ea4b48;
+    --yellowcolor: rgb(236, 236, 15);
+
+    --font-family: "Poppins", sans-serif;
+    --second-family: "Segoe Script", sans-serif;
+    --third-family: "Dancing Script", sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    height: 1000vh;
+}
+
+/*--------------------- first heading start here ----------------------------*/
+#first-heading {
+    background: var(--gray-scale-gray--800);
+    padding: 5px 0;
+}
+
+#first-heading .location {
+    display: flex;
+    align-items: center;
+}
+
+#first-heading .location p {
+    margin-bottom: 0;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 130%;
+    color: var(--gray-scale-gray--300);
+}
+
+#first-heading .location span {
+    line-height: 0;
+    color: var(--gray-scale-gray--300);
+}
+
+#first-heading .details {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+
+#first-heading .details select {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 130%;
+    text-align: center;
+    color: var(--gray-scale-gray--300);
+    border: none;
+    background-color: transparent;
+    outline: none;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#first-heading .details .sign a {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 130%;
+    color: var(--gray-scale-gray--300);
+    text-decoration: none;
+}
+
+#first-heading .details .sign {
+    border-left: 1px solid var(--gray-scale-gray--300);
+    padding-left: 20px;
+    line-height: 16px;
+}
+
+#first-heading .details .select {
+    padding-right: 20px;
+}
+
+#first-heading .details select:nth-child(1) {
+    border-left: none;
+    border-right: none;
+}
+
+#first-heading .details select:nth-child(2) {
+    border-left: none;
+}
+
+#first-heading .details .backtick {
+    color: var(--gray-scale-gray--300);
+
+}
+
+/*--------------------- first heading ends here ----------------------------*/
+
+/*--------------------- second heading starts here ----------------------------*/
+#second-heading {
+    margin-top: 25px;
+}
+
+#second-heading .search input {
+    width: 75%;
+    display: inline-block;
+    padding: 12px 0px;
+    border: 1px solid #808080;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-right: none;
+
+}
+
+#second-heading .search input:focus {
+    outline: none;
+}
+
+#second-heading .search input::placeholder {
+    display: inline-block;
+    padding: 0 44px;
+    color: green;
+}
+
+#second-heading .search button {
+    width: 25%;
+    border: 1px solid #808080;
+    border-left: none;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color: #00B207;
+    color: #fff;
+}
+
+#second-heading .search form {
+    position: relative;
+}
+
+#second-heading .search span.search-icon {
+    position: absolute;
+    left: 0;
+    top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    padding-left: 10px;
+}
+
+
+#second-heading .first {
+    padding-right: 16px;
+    border-right: 1px solid #CCCCCC;
+    line-height: 15px !important;
+}
+
+#second-heading .second {
+    padding-left: 16px;
+    position: relative;
+}
+
+#second-heading .second .counter {
+    position: absolute;
+    top: -6px;
+    left: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 18px;
+    width: 18px;
+    background-color: green;
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    line-height: 0;
+}
+
+#second-heading .third {
+    padding-left: 12px;
+}
+
+#second-heading .third p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 120%;
+    color: var(--gray-scale-gray--700);
+    margin-bottom: 8px;
+}
+
+#second-heading .third h5 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    color: var(--gray-scale-gray--900);
+}
+
+/*--------------------- second heading ends here ----------------------------*/
+
+/*------------------------- navbar start here ------------------------------------*/
+nav ul li a {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+nav .nav-first {
+    background-color: green;
+    padding: 17px 0;
+}
+
+nav .nav-first span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+nav .nav-first .menu-icon {
+    padding-left: 27px;
+    padding-right: 5px;
+}
+
+nav .nav-first button {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--gray-scale-white);
+    border: none;
+    padding-right: 15px;
+}
+
+nav .nav-first button span.down-arrow {
+    padding-left: 8px;
+}
+
+nav .nav-first button:hover {
+    color: white;
+}
+
+nav button.button-first {
+    font-family: var(--font-family) !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    line-height: 150% !important;
+    color: var(--gray-scale-gray--500) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    padding: 0 16px !important;
+
+}
+
+nav button.button-first span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    padding-left: 5px;
+}
+
+nav .contract span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+nav .contract h5 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--gray-scale-gray--900);
+    margin-bottom: 0;
+}
+
+nav .dropdown-menu {
+    background-color: #00B207;
+    margin-top: 30px !important;
+
+}
+
+nav .dropdown-menu a {
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 12px !important;
+    line-height: 130% !important;
+    color: var(--gray-scale-gray--300) !important;
+    text-decoration: none !important;
+    color: black !important;
+    padding: 0 5px !important;
+    text-align: center;
+}
+
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+    width: 100%;
+}
+
+nav .dropdown-menu a {
+    padding: 8px 5px !important;
+}
+
+/*------------------------- navbar ends here ------------------------------------*/
+
+/*------------------------- banner start here ----------------------------------*/
+#banner h3 {
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--branding-success);
+    margin-bottom: 0;
+}
+
+#banner h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 56px;
+    line-height: 120%;
+    color: var(--gren-gray-scale-900);
+    margin-bottom: 0;
+}
+
+#banner p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-500);
+}
+
+#banner a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    color: var(--gray-scale-white);
+    background-color: #00B207;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 17px 35px;
+    border-radius: 40px;
+}
+
+#banner span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    color: white;
+    padding-left: 10px;
+}
+
+#banner .slider {
+    position: relative;
+}
+
+#banner .offer {
+    height: 80px;
+    width: 80px;
+    background-color: #FF8A00;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    position: absolute;
+    left: 40%;
+    top: 50px;
+    padding: 10px;
+
+}
+
+#banner .offer h1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gray-scale-white);
+    margin-bottom: 0;
+}
+
+#banner .offer h2 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--gray-scale-white);
+    margin-bottom: 0;
+}
+
+#banner .slick-arrow {
+    background-color: #00b207;
+}
+
+#banner .slick-dots li {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#banner .slick-dots li button {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: green;
+    padding: 0;
+}
+
+.slick-dots li button:before {
+    content: '';
+}
+
+#banner .slick-dots .slick-active button {
+    width: 16px;
+    border-radius: 50px;
+    background-color: green;
+}
+
+/*------------------------- banner start here ----------------------------------*/
+
+/*------------------------------- product start here ----------------------------------*/
+#product {
+    margin-top: 70px;
+}
+
+#product .heading h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gray-scale-gray--900);
+}
+
+#product .product-btn {
+    margin-top: 24px;
+    text-align: center;
+}
+
+#product .product-btn button {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--gray-scale-gray--500);
+    border: none;
+    background-color: transparent;
+    border-right: 1px solid #B4CCB4;
+    text-align: center;
+    line-height: 16px;
+    display: inline-block;
+    padding: 0 24px;
+}
+
+#product .product-btn button:last-child {
+    border-right: none;
+
+}
+
+#product .contains {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+#product .contains .contains-details h5 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-700);
+    margin-bottom: 0;
+}
+
+#product .contains .contains-details span {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-900);
+}
+
+#product .contains .contains-details del {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-decoration: line-through;
+    color: var(--gren-gray-scale-400);
+}
+
+#product .contains .contains-details .ratting span.active {
+    color: #FF8A00;
+}
+
+#product .contains .contains-details .ratting span.Unactive {
+    color: #CCCCCC;
+}
+
+#product .contains .contains-details .ratting span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+#product .contains .bag-icon span {
+    height: 50px;
+    width: 50px;
+    background-color: #00B207;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    color: white;
+    font-weight: bolder;
+    padding: 13px;
+    border-radius: 50%;
+}
+
+#product .product-card {
+    border: 1px solid var(--gren-gray-scale-100);
+    padding: 20px;
+    position: relative;
+}
+
+#product .product-card:hover {
+    border: 1px solid var(--branding-success-dark);
+
+}
+
+#product .icons {
+    position: absolute;
+    right: 25px;
+    top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+#product .icons span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    height: 48px;
+    width: 48px;
+    border: 1px solid #F2F2F2;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    transform: translateX(-60px);
+    transition: 0.5s;
+    visibility: hidden;
+    opacity: 0;
+    display: inline-block;
+    padding: 12px;
+}
+
+#product .product-card:hover .icons span {
+    transform: translateX(0);
+    visibility: visible;
+    opacity: 1;
+}
+
+#product .icons span:nth-last-child(2) {
+    transition-delay: 0.3s;
+}
+
+#product .icons span:hover {
+    background-color: #00B207;
+}
+
+.custom-tooltip {
+    --bs-tooltip-bg: green;
+    --bs-tooltip-color: var(--bs-white);
+}
+
+#product .sale {
+    background-color: #EA4B48;
+    display: inline-block;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#product .sale h5 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--gray-scale-white);
+    margin-bottom: 0;
+}
+
+/*------------------------------- product ends here ----------------------------------*/
+
+/*------------------------------- section-details starts here --------------------------------*/
+#section-details {
+    margin-top: 130px;
+}
+
+#section-details .slider-nav {
+    position: relative;
+}
+
+#section-details .slider-nav .prev {
+    position: absolute;
+    left: 90px;
+    top: -40px;
+    z-index: 1;
+}
+
+#section-details .slider-nav .prev span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+
+}
+
+#section-details .slider-nav .next {
+    position: absolute;
+    left: 90px;
+    bottom: -40px;
+    z-index: 1;
+}
+
+#section-details .slider-nav .next span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+
+}
+
+#section-details .slider-nav .slick-current {
+    border: 1px solid green;
+}
+
+.magnifier {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#section-details .second-part .heading h5 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 120%;
+    color: var(--gray-scale-gray--900);
+}
+
+#section-details .second-part .heading {
+    position: relative;
+}
+
+#section-details .second-part .heading h6 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--branding-success-dark);
+    padding: 4px 8px;
+    background: rgba(32, 181, 38, 0.2);
+    border-radius: 4px;
+    margin-left: 5px;
+    position: absolute;
+    left: 334px;
+    top: -7px;
+}
+
+#section-details .second-part .off del {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    text-decoration: line-through;
+    color: var(--gray-scale-gray--300);
+}
+
+#section-details .second-part .off span {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 150%;
+    color: var(--branding-success-dark);
+    padding-left: 4px;
+    padding-right: 12px;
+}
+
+
+#section-details .second-part .off p {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--branding-error);
+    margin-bottom: 0;
+    background: rgba(234, 75, 72, 0.1);
+    padding: 3px 10px;
+    border-radius: 30px;
+}
+
+
+#section-details .second-part .brand h3 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--gray-scale-gray--500);
+}
+
+#section-details .second-part .brand {
+    position: relative;
+}
+
+#section-details .second-part .brand .share {
+    position: absolute;
+    top: 0;
+    right: 20px;
+}
+
+#section-details .second-part .brand .share span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    height: 34px;
+    width: 34px;
+    background-color: #00B207;
+    border-radius: 47px;
+    padding: 10px;
+    color: white;
+    margin-left: 5px;
+}
+
+#section-details .second-part .brand a {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--gray-scale-gray--900);
+    text-decoration: none;
+}
+
+#section-details .second-part .add-card {
+    margin-top: 20px;
+}
+
+#section-details .second-part .add-card .dec {
+    border: none;
+    background-color: transparent;
+}
+
+#section-details .second-part .add-card .dec span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    height: 34px;
+    width: 34px;
+    background-color: var(--gray-scale-gray--300);
+    border-radius: 170px;
+}
+
+#section-details .second-part .add-card input {
+    width: 20px;
+    z-index: 1;
+    border: 1px solid black;
+    text-align: center;
+
+}
+
+#section-details .second-part .add-card .inc {
+    border: none;
+    background-color: transparent;
+}
+
+#section-details .second-part .add-card .inc span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    height: 34px;
+    width: 34px;
+    background-color: var(--gray-scale-gray--300);
+    border-radius: 170px;
+}
+
+#section-details .second-part .add-card .counter {
+    display: inline;
+    border: 1px solid var(--gray-scale-gray--300);
+    padding: 10px;
+    border-radius: 170px;
+}
+
+
+
+
+#section-details .second-part .add-card .cart a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    color: var(--gray-scale-white);
+    padding: 0 96px;
+    padding-top: 5px;
+    text-decoration: none;
+    background-color: #00B207;
+    margin: 0 5px;
+    border-radius: 43px;
+    margin-left: 12px;
+    padding-top: 12px;
+}
+
+#section-details .second-part .add-card .cart a span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    padding-left: 5px;
+}
+
+
+#section-details .second-part .add-card .heart span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    height: 52px;
+    width: 52px;
+    background-color: var(--gray-scale-gray--300);
+    border-radius: 43px;
+    margin-left: 12px;
+}
+
+/*------------------------------- section-details ends here ----------------------------------*/
+
+/*------------------------------ count down start here --------------------------------*/
+#countdown {
+    margin-top: 100px;
+    background-color: #EDF2EE;
+    text-align: center;
+    padding: 50px 0 !important;
+}
+
+#countdown ul {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: center;
+}
+
+#countdown h3 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--branding-success);
+}
+
+#countdown h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gren-gray-scale-900);
+}
+
+#countdown .heading {
+    padding-top: 50px;
+}
+
+#countdown .counter #example li {
+    margin: 0 5px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 6px;
+    position: relative;
+}
+
+#countdown .counter #example li::after {
+    position: absolute;
+    content: '';
+    height: 6px;
+    width: 6px;
+    background-color: black;
+    right: -8px;
+    top: 50px;
+    border-radius: 50%;
+
+}
+
+#countdown .counter #example li:last-child::after {
+    display: none;
+}
+
+#countdown .counter #example li:last-child::before {
+    display: none;
+}
+
+
+#countdown .counter #example li::before {
+    position: absolute;
+    content: '';
+    height: 6px;
+    width: 6px;
+    background-color: black;
+    right: -8px;
+    top: 40px;
+    border-radius: 50%;
+
+}
+
+#countdown .counter #example li span {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--branding-success);
+}
+
+#countdown .counter #example li p {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--gren-gray-scale-500);
+    margin-bottom: 0;
+}
+
+#countdown a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    color: var(--gray-scale-white);
+    text-decoration: none;
+    background-color: #00B207;
+    display: inline-flex;
+    padding: 16px 40px;
+    border-radius: 43px;
+}
+
+#countdown a:hover {
+    background-color: transparent;
+    color: var(--branding-success);
+}
+
+#countdown a span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+#countdown .img-2 {
+    position: relative;
+}
+
+#countdown .img-2 img {
+    position: absolute;
+    bottom: -48px;
+    left: 0;
+    height: 350px;
+}
+
+#countdown .img-1 {
+    position: relative;
+}
+
+#countdown .img-1 img {
+    position: absolute;
+    bottom: 51px;
+    left: 0;
+}
+
+/*------------------------------ count down ends here --------------------------------*/
+
+/*------------------------------ video section start here -----------------------------*/
+#video {
+    margin-top: 100px;
+    background-color: #EDF2EE;
+    padding-bottom: 270px;
+    position: relative;
+}
+
+
+#video .heading h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gren-gray-scale-900);
+    margin-top: 100px;
+    margin-bottom: 43px;
+}
+
+#video .client-review {
+    background-color: #fff;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+}
+
+#video .client-review::after {
+    position: absolute;
+    content: '';
+    height: 30px;
+    width: 30px;
+    background-color: #fff;
+    bottom: -26px;
+    transform: rotate(45deg) translateX(-50%);
+    left: 50%;
+}
+
+#video .client-review img {
+    padding-top: 32px;
+    padding-bottom: 44px;
+}
+
+#video .client-review p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--gren-gray-scale-600);
+    padding-bottom: 44px;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+#video .client-name {
+    text-align: center;
+    margin-top: 25px;
+}
+
+#video .client-name h4 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--gren-gray-scale-900);
+    margin-bottom: 0;
+}
+
+#video .client-name h5 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--gren-gray-scale-500);
+}
+
+#video .information {
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding: 250px;
+    background-position: center;
+    transform: translateY(50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 383px;
+    left: 0;
+}
+
+#video .information h5 {
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gray-scale-white);
+
+}
+
+#video .information span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    color: #fff;
+
+}
+
+
+#video .latest {
+    position: absolute;
+    top: 1335px;
+    left: 0;
+    text-align: center;
+    align-items: center;
+}
+
+#video .latest .heading h1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gren-gray-scale-900);
+    padding-top: 100px;
+    padding-bottom: 40px;
+
+}
+
+#video .latest .latest1 {
+    background-color: #fff;
+    padding: 10px;
+    position: relative;
+}
+
+#video .latest .latest1 h3 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-900);
+}
+
+#video .latest .latest1 p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-500);
+}
+
+#video .latest .latest1 a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    color: var(--branding-success);
+}
+
+#video .latest .latest1 a span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+#video .latest .latest1 .date{
+    display: inline-block;
+    background-color: #F2F2F2;
+    padding: 10px;
+    border-radius: 6px;
+    position: absolute;
+    top: 42%;
+    left: 30px;
+}
+
+#video .latest .latest1 .date h5 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--gray-scale-gray--900);
+    margin-bottom: 0;
+}
+
+#video .latest .latest1 .date h6 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--gray-scale-gray--500);
+    margin-bottom: 0;
+}
+
+/*------------------------------ video section ends here -----------------------------*/

@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echobazar</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- iconify link -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+
+    <!-- slick css -->
+    <link rel="stylesheet" href="./assets/css/slick.css">
+
+    <!-- slick min link -->
+    <link rel="stylesheet" href="./assets/css/slick-theme.min.css">
+
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- ressponssive link -->
+    <link rel="stylesheet" href="./assets/css/ressponssive.css">
+</head>
+
+<body>
+
+
+    <header>
+        <!-- 1st heading start here -->
+        <section id="first-heading" class="d-none d-xl-block">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-xl-5 location ">
+                        <span><iconify-icon icon="mi:location" width="24" height="24"></iconify-icon></span>
+                        <p>Store Location: Lincoln- 344, Illinois, Chicago, USA</p>
+                    </div>
+
+                    <div class="col-xl-5 details">
+
+                        <div class="select">
+                            <select name="" id="">
+                                <option value="">Eng</option>
+                                <option value="">Ban</option>
+                            </select>
+
+                            <select name="" id="">
+                                <option value="">Usd</option>
+                                <option value="">Ukd</option>
+                            </select>
+
+                        </div>
+
+                        <div class="sign">
+                            <a href="#">Sign in</a> <span class="backtick">/</span>
+                            <a href="#">Sign up</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 1st heading ends here -->
+
+        <!------------------------------ second heading start here ----------------------->
+        <section id="second-heading" class="d-none d-xl-block">
+            <div class="container">
+                <div class="row justify-content-between">
+
+                    <div class="col-xl-3">
+                        <a href="./index.html">
+                            <img src="./assets/images/Logo.png" alt="">
+                        </a>
+                    </div>
+                    <div class="col-xl-5 search">
+
+                        <form action="" class="d-flex">
+                            <span class="search-icon"><iconify-icon icon="iconoir:search" width="24"
+                                    height="24"></iconify-icon></span>
+                            <input type="text" placeholder="search">
+                            <button>search</button>
+                        </form>
+                    </div>
+                    <div class="col-xl-3 align-items-center d-flex justify-content-end">
+                        <div class="first">
+                            <span><iconify-icon icon="lucide:heart" width="30" height="30"></iconify-icon></span>
+                        </div>
+                        <div class="second">
+                            <span class="counter">0</span>
+                            <span><iconify-icon icon="ion:bag-outline" width="30" height="30"></iconify-icon></span>
+                        </div>
+                        <div class="third">
+                            <p>Shopping cart:</p>
+                            <h5>$57.00</h5>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!------------------------------ second heading ends here ----------------------->
+
+        <!------------------------- mobile heading start here -------------------------->
+        <section id="mobile-heading" class="d-xl-none">
+            <div class="container">
+                <div class="row p-3 align-items-center text-center justify-content-between">
+                    <div class="col">
+                        <a href="#" class="d-flex align-items-center justify-content-center mobile-menu-icon type="
+                            button data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+                            aria-controls="offcanvasRight"><iconify-icon icon="icon-park-twotone:menu-fold-one"
+                                width="24" height="24"></iconify-icon></a>
+                    </div>
+                    <div class="col">
+                        <a href="#">
+                            <img src="./assets/images/Logo.png" alt="">
+                        </a>
+                    </div>
+                    <div class="col">
+                        <span class="d-flex align-items-center justify-content-center mobile-search-icon"><iconify-icon
+                                icon="iconoir:search" width="24" height="24"></iconify-icon></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!------------------------- mobile heading ends here -------------------------->
+
+
+        <!-- offcanvase start here -->
+        <!-- <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+            aria-controls="offcanvasRight">Toggle right offcanvas</button> -->
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasRightLabel"><a href="#"><img src="./assets/images/Logo.png"
+                            alt=""></a></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body">
+
+                <div class="dropdown text-center">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Home
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="dropdown text-center">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Shop
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown text-center">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Pages
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown text-center">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Blog
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown text-center">
+                    <button>
+                        About
+                    </button>
+
+                </div>
+
+                <div class="dropdown text-center">
+                    <button>
+                        Contract
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <!-- offcanvase start here -->
+
+        <!------------------------- mobile search bar start ----------------------------->
+
+        <section id="search-bar" class="d-xl-none">
+            <div class="container">
+                <form action="">
+                    <span><iconify-icon icon="iconoir:search" width="24" height="24"></iconify-icon></span>
+                    <input type="text" placeholder="search">
+
+                    <div class="cross">
+                        <span><iconify-icon icon="codex:cross" width="24" height="24"></iconify-icon></span>
+                    </div>
+                </form>
+
+                <div class="row g-2 mt-2">
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/1.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Green Apple</h3>
+                                <span>$14.99</span>
+                                <del>$20.99</del>
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/2.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Mango</h3>
+                                <span>$14.99</span>
+
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/3.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Red Tomatto</h3>
+                                <span>$14.99</span>
+
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/4.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Fresh Cawliflaour</h3>
+                                <span>$14.99</span>
+
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/5.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Green Lettuce</h3>
+
+                                <span>$14.99</span>
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/6.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Eggplant</h3>
+
+                                <span>$14.99</span>
+
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/7.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Eggplant</h3>
+                                <span>$14.99</span>
+
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 ">
+                        <div class="div p-3 shadow">
+                            <img class="img-fluid" src="./assets/images/product-image/8.png" alt="">
+
+                            <div class="product-details text-center">
+                                <h3>Eggplant</h3>
+                                <span>$14.99</span>
+
+                            </div>
+
+                            <div class="ratting text-center">
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="active"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                                <span class="Unactive"><iconify-icon icon="bitcoin-icons:star-filled" width="24"
+                                        height="24"></iconify-icon></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+            </div>
+        </section>
+        <!------------------------- mobile search bar ens ----------------------------->
+
+        <!---------------------- mobile footer start here ----------------------------->
+        <section id="mobile-footer" class="d-xl-none">
+            <div class="container">
+                <div class="row text-center p-3 pb-0">
+                    <div class="col">
+                        <span style="color: goldenrod;"><iconify-icon icon="hugeicons:gift" width="24"
+                                height="24"></iconify-icon></span>
+                        <p style="color: white;">offer</p>
+                    </div>
+                    <div class="col">
+                        <span style="color: goldenrod;"><iconify-icon icon="solar:card-linear" width="24"
+                                height="24"></iconify-icon></span>
+                        <p style="color: white;">card</p>
+                    </div>
+                    <div class="col">
+                        <span style="color: goldenrod;"><iconify-icon icon="icon-park-solid:order" width="24"
+                                height="24"></iconify-icon></iconify-icon></span>
+                        <p style="color: white;">PreOrder</p>
+                    </div>
+                    <div class="col">
+                        <span style="color: goldenrod;"><iconify-icon icon="codicon:account" width="24"
+                                height="24"></iconify-icon></span>
+                        <p style="color: white;">Account</p>
+                    </div>
+                    <div class="col">
+                        <span style="color: goldenrod;"><iconify-icon icon="lets-icons:setting-line" width="24"
+                                height="24"></iconify-icon></span>
+                        <p style="color: white;">setting</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!---------------------- mobile footer ends here ----------------------------->
+    </header>
+
+    <!------------------------ header ends here --------------------------------------->
+
+
+    <!----------------------------- nav start here ------------------------------------>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary d-none d-xl-block p-0 m-2">
+        <div class="container">
+            <div class="dropdown nav-first">
+                <button class="btn dropdown-toggle d-flex align-items-center justify-content-center" type="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    <span class="menu-icon"><iconify-icon icon="material-symbols-light:menu-rounded" width="24"
+                            height="24"></iconify-icon></span>
+                    All Categories
+
+                    <span class="down-arrow"><iconify-icon icon="ep:arrow-down" width="24"
+                            height="24"></iconify-icon></span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+                aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="btn d-flex  button-first border-0  dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Home
+
+                                <span class="down-arrow"><iconify-icon icon="ep:arrow-down" width="24"
+                                        height="24"></iconify-icon></span>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="btn d-flex button-first border-0  dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Shop
+
+                                <span class="down-arrow"><iconify-icon icon="ep:arrow-down" width="24"
+                                        height="24"></iconify-icon></span>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="btn d-flex button-first border-0  dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Pages
+
+                                <span class="down-arrow"><iconify-icon icon="ep:arrow-down" width="24"
+                                        height="24"></iconify-icon></span>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="btn d-flex button-first border-0  dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Blog
+
+                                <span class="down-arrow"><iconify-icon icon="ep:arrow-down" width="24"
+                                        height="24"></iconify-icon></span>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="btn button-first border-0" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                About Us
+                            </button>
+
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <div class="dropdown">
+                            <button class="btn button-first border-0" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Contract
+                            </button>
+
+                        </div>
+                    </li>
+
+                </ul>
+
+                <div class="contract d-flex ">
+                    <span><iconify-icon icon="teenyicons:phonecall-outline" width="24"
+                            height="24"></iconify-icon></span>
+                    <h5>(219) 555-0114</h5>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!----------------------------- nav ends here ------------------------------------>
+
+    <!------------------------ sectiopn details start here --------------------------->
+    <section id="section-details">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-xl-6">
+                    <div class="row align-items-center">
+                        <div class="col-xl-4">
+                            <div class="slider-nav">
+                                <div><img class="img-fluid" src="./assets/images/product-image/1.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/2.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/3.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/4.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/5.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/6.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/7.png" alt=""></div>
+                                <div><img class="img-fluid" src="./assets/images/product-image/8.png" alt=""></div>
+
+                            </div>
+                        </div>
+                        <div class="col-xl-8">
+                            <div class="slider-for">
+                                <div><img class="example img-fluid" src="./assets/images/product-image/1.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/2.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/3.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/4.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/5.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/6.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/7.png" alt="">
+                                </div>
+                                <div><img class=" example img-fluid" src="./assets/images/product-image/8.png" alt="">
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-6 second-part">
+                    <div class="heading d-flex">
+                        <h5>Chinese Cabbage</h5>
+                        <h6>In Stock</h6>
+                    </div>
+
+                    <div class="off d-flex align-items-center">
+                        <del>$48.00</del>
+                        $<span class="count-price">17.28</span>
+                        <p>64% Off</p>
+
+                    </div>
+
+                    <div class="brand mt-3">
+                        
+                            <span>Brand:</span>
+                        <img class="img-fluid" src="./assets/images/Group 19.png" alt="">
+                        <h3>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+                            Nulla nibh diam, blandit vel consequat nec, ultrices et ipsum. Nulla varius magna a
+                            consequat pulvinar. </h3>
+                        
+
+                        <div class="share">
+                            <a href="#">Share item:</a>
+                            <span><iconify-icon icon="iconoir:facebook" width="24" height="24"></iconify-icon></span>
+                            <span><iconify-icon icon="mdi:twitter" width="24" height="24"></iconify-icon></span>
+                            <span><iconify-icon icon="simple-line-icons:vector" width="24" height="24"></iconify-icon></iconify-icon></span>
+                            <span><iconify-icon icon="ri:instagram-line" width="24" height="24"></iconify-icon></span>
+                        </div>
+                    </div>
+
+                    <div class="add-card d-flex">
+
+                        <div class="counter">
+                            <button class="dec">
+                                <span><iconify-icon icon="bitcoin-icons:minus-outline" width="14"
+                                        height="14"></iconify-icon></span>
+                            </button>
+
+                            <input type="text" class="count_result" value="1">
+
+                            <button class="inc">
+                                <span><iconify-icon icon="iconoir:plus" width="14"
+                                        height="14"></iconify-icon></iconify-icon></span>
+                            </button>
+
+
+                        </div>
+
+                        <div class="cart d-flex">
+                            <a href="#">Add to Cart <span><iconify-icon icon="iconoir:bag" width="24"
+                                        height="24"></iconify-icon></span></a>
+                        </div>
+
+                        <div class="heart">
+                            <span><iconify-icon icon="mdi-light:heart" width="20" height="20"></iconify-icon></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!------------------------ sectiopn details ends here --------------------------->
+
+
+
+
+    <!-- jequery link -->
+    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+
+    <!-- jequery filter -->
+    <script src="./assets/js/category-filter.js"></script>
+
+    <!-- jequery zoom -->
+    <script src="./assets/js/zoomsl.min.js"></script>
+
+    <!-- bootstarp link -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- slick slider -->
+    <script src="./assets/js/slick.min.js"></script>
+
+    <!--------- custom app ------------------>
+    <script src="./assets/js/app.js"></script>

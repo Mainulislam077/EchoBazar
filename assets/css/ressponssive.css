@@ -1,0 +1,297 @@
+/*---------------------------- mobile heading start-----------------------------*/
+#mobile-heading .mobile-menu-icon {
+    color: green;
+    line-height: 0;
+}
+
+#mobile-heading .mobile-search-icon {
+    color: green;
+    line-height: 0;
+
+}
+
+#mobile-heading {
+    box-shadow: -3px -3px 30px rgba(0, 128, 0, 0.093);
+}
+
+/*---------------------------- mobile heading ends-----------------------------*/
+
+/*---------------------------- mobile footer start ------------------------------*/
+#mobile-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    background-color: black;
+    width: 100%;
+    z-index: 1;
+}
+
+/*---------------------------- mobile footer ends ------------------------------*/
+
+/*----------------------------- mobile search bar starts -----------------------------*/
+#search-bar {
+    height: 0vh;
+    width: 100%;
+    z-index: 11;
+    position: absolute;
+    top: 0;
+    background-color: #fff;
+    visibility: hidden;
+    overflow-y: scroll;
+    transition: 0.3s;
+    z-index: 1;
+}
+
+#search-bar.Mobile-active{
+    visibility: visible;
+    height: 100vh;
+    z-index: 1;
+}
+
+#search-bar input {
+    width: 100%;
+    padding: 10px 20px;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+
+#search-bar input::placeholder {
+    padding-left: 35px;
+    color: green;
+}
+
+#search-bar form {
+    position: relative;
+}
+
+#search-bar form span {
+    position: absolute;
+    left: 12px;
+    top: 9px;
+}
+
+#search-bar .product-details h3 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-700);
+    margin-bottom: 0;
+    text-align: center;
+}
+
+#search-bar .product-details span {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--gren-gray-scale-900);
+    text-align: center;
+}
+
+#search-bar .product-details del {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-decoration: line-through;
+    color: var(--gren-gray-scale-400);
+    text-align: center;
+}
+
+#search-bar span.active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    color: #FF8A00;
+}
+
+#search-bar span.Unactive {
+    color: #CCCCCC;
+}
+
+#search-bar form{
+    position: relative;
+}
+
+#search-bar form .cross {
+    position: absolute;
+    right: 33px;
+    top: 5px;
+
+}
+
+#search-bar form .cross span{
+    height: 20px;
+    width: 20px;
+    background-color: green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    border-radius: 50%;
+    padding: 10px !important;
+}
+
+.offcanvas-body{
+   background-color: rgba(0, 128, 0, 0.681);
+}
+
+.offcanvas-body .dropdown button{
+    background-color: transparent !important;
+   color: black;
+   border: none;
+   font-size: large;
+   font-weight: bold;
+}
+
+.offcanvas-body .dropdown .dropdown-menu{
+    background-color: darkgreen;
+    /* color: white; */
+}
+.offcanvas-body .dropdown .dropdown-menu .dropdown-item{
+    color: black;
+    font-weight: bold;
+}
+
+/*----------------------------- mobile search bar ends -----------------------------*/
+
+/*------------------------- banner part start here ------------------------------*/
+@media (max-width: 992px) { 
+    #banner .banner-details{
+        text-align: center;
+    }
+
+
+    #banner h3 {
+   
+    font-size: 14px;
+}
+
+#banner h4 {
+    font-size: 35px; 
+}
+
+#banner p {
+    font-size: 16px;
+}
+
+#banner a {
+    font-size: 12px;
+    padding: 12px 28px;
+    border-radius: 40px;
+    margin-bottom: 20px;
+}
+
+#banner .offer {
+    top: 30px;
+    left: 80%;
+    padding: 10px;
+}
+
+#banner .slick-arrow{
+    display: none;
+}
+
+/*----------------------- product start here ---------------------------*/
+#product .heading h4 {
+    font-size: 25px;
+}
+
+#product .product-btn button {
+    font-size: 12px;
+    padding: 0 16px;
+}
+
+/*----------------------- product ends here ---------------------------*/
+
+
+#section-details .second-part .add-card .dec span {
+    height: 14px;
+    width: 14px;
+    background-color: var(--gray-scale-gray--300);
+    border-radius: 17px;
+}
+
+#section-details .second-part .add-card .inc span {
+    height: 14px;
+    width: 14px;
+    background-color: var(--gray-scale-gray--300);
+    border-radius: 17px;
+}
+
+#section-details .second-part .add-card .counter {
+    display: inline;
+    border: 1px solid var(--gray-scale-gray--300);
+    padding: 5px;
+    border-radius: 17px;
+    display: flex;
+}
+
+#section-details .second-part .add-card .cart a span{
+    display: none;
+}
+
+#section-details .second-part .add-card .cart a{
+    padding-top: 15px;
+}
+
+
+
+#countdown .img-1 img{
+   display: none;
+}
+#countdown .img-2 img{
+   display: none;
+}
+
+#video .information {
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding: 125px;
+    background-position: center;
+    transform: translateY(50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 77%;
+    left: -7px;
+}
+
+#video .information h5{
+    display: none;
+}
+
+#video .latest .latest1 .date{
+    top: 42%;
+    left: 50px;
+}
+
+#video .latest {
+    position: absolute;
+    top: 1635px;
+    left: 0;
+    text-align: center;
+    align-items: center;
+}
+
+#video .latest .heading h1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--gren-gray-scale-900);
+    padding-top: 150px;
+    padding-bottom: 10px;
+
+}
+
+ }
+
+
